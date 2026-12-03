@@ -80,5 +80,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-03T06:51:21.355Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-6",
+    "path": "/about-us",
+    "type": "page",
+    "title": "Meet Ilker & Betul, Our Story | The Elegance Hair Bar",
+    "seoTitle": "Meet Ilker & Betul, Our Story | The Elegance Hair Bar",
+    "seoDescription": "Meet Ilker and Betul, the husband and wife team behind The Elegance Hair Bar in Auburn, with 30+ years of combined experience in ladies' hair and barbering.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-03T07:00:50.245Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-03T07:00:50.245Z",
+    "updatedBy": "derek"
   }
 ]
