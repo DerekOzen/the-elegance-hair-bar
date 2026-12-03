@@ -1,10 +1,10 @@
 {
-  "name": "Your Business",
+  "name": "The Elegance Hair Bar",
   "tagline": "Quality you can trust",
-  "phone": "",
-  "email": "",
-  "areas": "",
-  "hoursWeek": "Mon–Fri 9am–5pm",
-  "hoursSat": "Closed",
+  "phone": "0412 860 575",
+  "email": "info@theelegancehairbar.com.au",
+  "areas": "Auburn",
+  "hoursWeek": "Mon to Wed 9am to 6pm, Thu 9am to 9pm, Fri 9am to 6pm and Sun 10am to 4pm",
+  "hoursSat": "Sat 9am to 6pm",
   "siteUrl": "https://theelegancehairbar.com.au"
 }
