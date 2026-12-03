@@ -77,7 +77,8 @@
     "status": "published",
     "createdAt": "2026-12-03T06:30:47.208Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T06:31:16.269Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T06:31:26.963Z",
+    "updatedBy": "joshua",
+    "noindex": true
   }
 ]
