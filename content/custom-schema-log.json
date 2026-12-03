@@ -1,0 +1,31 @@
+{
+  "batches": [
+    {
+      "batchId": "csg-mx76js2r-6bvi",
+      "at": "2026-12-03T06:34:50.979Z",
+      "count": 5,
+      "changes": [
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-ELEGANCE-001"
+        },
+        {
+          "path": "/price-list",
+          "newRecordId": "SCHEMA-ELEGANCE-002"
+        },
+        {
+          "path": "/about-us",
+          "newRecordId": "SCHEMA-ELEGANCE-003"
+        },
+        {
+          "path": "/contact",
+          "newRecordId": "SCHEMA-ELEGANCE-004"
+        },
+        {
+          "path": "/thank-you",
+          "newRecordId": "SCHEMA-ELEGANCE-005"
+        }
+      ]
+    }
+  ]
+}
