@@ -1,6 +1,38 @@
 {
   "batches": [
     {
+      "batchId": "csg-mx76kfn2-ytvw",
+      "at": "2026-12-03T06:35:21.518Z",
+      "count": 5,
+      "changes": [
+        {
+          "path": "/",
+          "oldRecordId": "SCHEMA-ELEGANCE-001",
+          "newRecordId": "SCHEMA-ELEGANCE-001"
+        },
+        {
+          "path": "/price-list",
+          "oldRecordId": "SCHEMA-ELEGANCE-002",
+          "newRecordId": "SCHEMA-ELEGANCE-002"
+        },
+        {
+          "path": "/about-us",
+          "oldRecordId": "SCHEMA-ELEGANCE-003",
+          "newRecordId": "SCHEMA-ELEGANCE-003"
+        },
+        {
+          "path": "/contact",
+          "oldRecordId": "SCHEMA-ELEGANCE-004",
+          "newRecordId": "SCHEMA-ELEGANCE-004"
+        },
+        {
+          "path": "/thank-you",
+          "oldRecordId": "SCHEMA-ELEGANCE-005",
+          "newRecordId": "SCHEMA-ELEGANCE-005"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mx76js2r-6bvi",
       "at": "2026-12-03T06:34:50.979Z",
       "count": 5,
