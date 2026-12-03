@@ -65,7 +65,7 @@
   },
   {
     "id": "pg-7",
-    "path": "/home-2",
+    "path": "/",
     "type": "page",
     "title": "Home 2",
     "seoTitle": "Auburn Hair Salon & Barber | The Elegance Hair Bar",
@@ -73,10 +73,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-03T07:08:39.550Z",
+    "status": "published",
+    "updatedAt": "2026-12-03T07:09:19.910Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-03T07:08:28.671Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "isHome": true
   }
 ]
