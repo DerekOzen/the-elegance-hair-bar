@@ -96,5 +96,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-03T07:01:02.677Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-7",
+    "path": "/home-2",
+    "type": "page",
+    "title": "Home 2",
+    "seoTitle": "Auburn Hair Salon & Barber | The Elegance Hair Bar",
+    "seoDescription": "The Elegance Hair Bar is a husband and wife hair salon and barber in Auburn NSW. Separate ladies and gents divisions, 30+ years combined experience. Book now.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-03T07:08:28.671Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-03T07:08:28.671Z",
+    "createdBy": "derek"
   }
 ]
